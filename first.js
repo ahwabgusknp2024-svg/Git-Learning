@@ -5,3 +5,4 @@ function updateBalance(value){
     balance+=value;
 }
 console.log("hello my");
+console.log("hii");
